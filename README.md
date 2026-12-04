@@ -54,10 +54,11 @@ delta-vault/
 ## Architecture & UML Diagrams
 
 ### 1. Domain & Service Class Diagram
-[bLLDRzf04BqZyHzMd9gMgEtLgg9Gugfk2KOsa2DQx0ciOkzQksCY6lM_TzPVDOw9o0MjzytdcxV3hK6kCK-JuS0y2PbnpLCM9ToO2Q8Msnp1YvGCnHzWNzesYP20nmoOqhXNmy5m039FMQ0IO2_30MF-mzmDxC6zyvP-SLfxxeEz-zkOJvLyJ4I42qM_nzBnVZ9VJMQRHU3VBvRsOh9Q-f.pdf](https://github.com/user-attachments/files/35879375/bLLDRzf04BqZyHzMd9gMgEtLgg9Gugfk2KOsa2DQx0ciOkzQksCY6lM_TzPVDOw9o0MjzytdcxV3hK6kCK-JuS0y2PbnpLCM9ToO2Q8Msnp1YvGCnHzWNzesYP20nmoOqhXNmy5m039FMQ0IO2_30MF-mzmDxC6zyvP-SLfxxeEz-zkOJvLyJ4I42qM_nzBnVZ9VJMQRHU3VBvRsOh9Q-f.pdf)
+<img width="1746" height="735" alt="1" src="https://github.com/user-attachments/assets/d93aadb3-392a-400f-9ed3-00a90b513e96" />
 
 ### 2. Concurrent Edit & Conflict Sequence Diagram
-[RLJRRfj047stv7yOfMf5LD_Yz2MLg69Zjw9nWWkaBqbahTc9WmAxQ5cGtAh_tXcCSt7o0bfcvimvPsOvBwqmjigpRaTKLgigNwFfTkYKM6rWgjVTJa4PQP8MGbaucilKUbfPexCCpH684YPB_o0fN8laHoMCtCKh-t2GCDD9bQEoZ1QXgTC4czIeJheTAQnOYnBXQAbBkp4O_LeqqTdq08.pdf](https://github.com/user-attachments/files/35879432/RLJRRfj047stv7yOfMf5LD_Yz2MLg69Zjw9nWWkaBqbahTc9WmAxQ5cGtAh_tXcCSt7o0bfcvimvPsOvBwqmjigpRaTKLgigNwFfTkYKM6rWgjVTJa4PQP8MGbaucilKUbfPexCCpH684YPB_o0fN8laHoMCtCKh-t2GCDD9bQEoZ1QXgTC4czIeJheTAQnOYnBXQAbBkp4O_LeqqTdq08.pdf)
+<img width="1227" height="826" alt="2" src="https://github.com/user-attachments/assets/bf0721a9-087d-4d89-ad6f-7defa4e0d003" />
+
 
 
 ---

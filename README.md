@@ -16,11 +16,6 @@ A versioned, collaborative document editing backend built with **Java** and **Sp
 * **Append-Only Edit Log & Snapshots:** Every change—including manual overwrites and reverts—is recorded as an immutable edit entry. Full snapshots are stored every `N` edits (default `50`) for fast reconstruction and rollbacks.
 * **Active Presence Heartbeats:** Tracks active editors and cursor positions within a configurable TTL window.
 
-### Out of Scope (V1)
-* Rich frontend editor UI
-* Multi-region distributed WebSocket/CRDT mesh
-* Binary file/media attachments and external SSO
-
 ---
 
 ## Tech Stack
@@ -33,20 +28,6 @@ A versioned, collaborative document editing backend built with **Java** and **Sp
 ---
 
 ## Repository Structure
-
-```text
-delta-vault/
-├── docs/
-│   ├── stage1-prd-and-rules.md
-│   └── stage2-schema-and-api.md
-├── sql/
-│   └── V1__init_schema.sql
-├── src/
-│   └── main/java/com/deltavault/...
-├── README.md
-└── .gitignore
-
-```
 
 ---
 

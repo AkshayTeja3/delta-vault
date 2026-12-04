@@ -1,4 +1,4 @@
-[bLLDRzf04BqZyHzMd9gMgEtLgg9Gugfk2KOsa2DQx0ciOkzQksCY6lM_TzPVDOw9o0MjzytdcxV3hK6kCK-JuS0y2PbnpLCM9ToO2Q8Msnp1YvGCnHzWNzesYP20nmoOqhXNmy5m039FMQ0IO2_30MF-mzmDxC6zyvP-SLfxxeEz-zkOJvLyJ4I42qM_nzBnVZ9VJMQRHU3VBvRsOh9Q-f.pdf](https://github.com/user-attachments/files/35879329/bLLDRzf04BqZyHzMd9gMgEtLgg9Gugfk2KOsa2DQx0ciOkzQksCY6lM_TzPVDOw9o0MjzytdcxV3hK6kCK-JuS0y2PbnpLCM9ToO2Q8Msnp1YvGCnHzWNzesYP20nmoOqhXNmy5m039FMQ0IO2_30MF-mzmDxC6zyvP-SLfxxeEz-zkOJvLyJ4I42qM_nzBnVZ9VJMQRHU3VBvRsOh9Q-f.pdf)# delta-vault
+# delta-vault
 
 A versioned, collaborative document editing backend built with **Java** and **Spring Boot**. `delta-vault` manages concurrent document edits using optimistic versioning (`baseVersion`), append-only edit logs, periodic state snapshots, active editor presence heartbeats, role-based access control (RBAC), and owner-configurable conflict resolution policies.
 
